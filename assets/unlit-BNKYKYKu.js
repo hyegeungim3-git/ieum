@@ -1,0 +1,1 @@
+import{Bt as e}from"./director-CHIjJZGY.js";var t=(t,n,r={})=>{let i=new e(r);return i.name=t,i.lights=!1,i.colorNode=n,i},n={transparent:!0,depthWrite:!1,blending:2,side:2},r={transparent:!1,depthWrite:!1,side:2,blending:5,blendSrc:201,blendDst:205};export{r as n,t as r,n as t};

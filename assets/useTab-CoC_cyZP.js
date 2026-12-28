@@ -1,0 +1,1 @@
+import{Gr as e,Ur as t}from"./index-4WZDlpL9.js";var n=e(t(),1),r=e=>{let[t,r]=n.useState(e);return n.useEffect(()=>{document.querySelector(`.st > .panel-body`)?.scrollTo(0,0)},[t]),[t,r]};export{r as t};
